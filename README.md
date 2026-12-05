@@ -1,6 +1,6 @@
 # Ngoc Huong Thao Nguyen
 
-### 2nd-year Educational Technology Student at [Faculty of Interdisciplinary Sciences, VNUHCM-HCMUS](https://www.hcmus.edu.vn/)
+### 2nd-year Educational Technology Student at [https://fis.hcmus.edu.vn/)
 
 - Currently studying and researching in **Educational Technology**, software development, and interactive learning experiences.
 - Future Goal: Pursuing a Master's degree in **Digital Humanities**.
