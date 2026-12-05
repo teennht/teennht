@@ -1,4 +1,4 @@
-# Huong Thao Nguyen
+# Ngoc Huong Thao Nguyen
 
 ### 2nd-year Educational Technology Student at [Faculty of Interdisciplinary Sciences, VNUHCM-HCMUS](https://www.hcmus.edu.vn/)
 
