@@ -12,8 +12,7 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [Caro](https://github.com/teennht/Caro) | Modular C++/SFML desktop Caro game featuring separated Core DLL & UI layers, turn timer, save/load states, Unicode Vietnamese rendering, and a dedicated test suite. | C++ · SFML · CMake · DLL · Testing |
-| [Chinese Chess (Cờ Tướng)](https://github.com/huynhnhi010700-maker/Chess)) *(Collaborator)* | Desktop Chinese Chess application supporting PvP & AI modes, 120s turn timer, move history tracking, and dual themes. | C++ · SFML |
-
+| [Chinese Chess (Cờ Tướng)](https://github.com/huynhnhi010700-maker/Chess) (Collaborator) | Desktop C++/SFML Chinese Chess application featuring PvP & multi-difficulty AI modes, Endgame Puzzles (Cờ Thế), configurable turn timer, board flipping, last-move & check highlights, save/load states, and bilingual (VN/EN) palace-themed UI. | C++ · SFML · CMake |
 ---
 
 ### Tech Stack & Tools
